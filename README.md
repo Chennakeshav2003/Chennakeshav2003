@@ -1,6 +1,6 @@
 # Hi 👋, I'm Chennakeshav Kanepogu
 
-### Data Analyst | Business Analyst
+### Data Analyst | Business Intelligence
 
 I'm a **Computer Science Engineering graduate** from CSMU, Navi Mumbai, based in Mumbai, India 🇮🇳.
 
@@ -17,7 +17,6 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chennakeshavkanepogu@gmail.com)
 
 ---
-
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science Engineering from CSMU, Navi Mumbai.
@@ -29,13 +28,14 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 - 🌱 Always learning and improving my technical and analytical skills.
 
 ---
-
 ## 🛠️ Technical Skills & Tools
 
 **Programming & Query Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/MachineLearning-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
 
 **Data Analysis & Visualization**
 
@@ -52,7 +52,6 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
-
 ## 📊 Areas of Interest
 
 - Exploratory Data Analysis (EDA)
@@ -64,7 +63,6 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 - Business Performance Analysis
 
 ---
-
 ## 🌐 Portfolio
 
 Explore my projects, skills, and professional journey:
@@ -72,7 +70,6 @@ Explore my projects, skills, and professional journey:
 **[Visit My Portfolio →](https://chennakeshav2003.github.io/portfolio/)**
 
 ---
-
 ## ⚡ Beyond the Data
 
 When I'm not working with data, I enjoy:
@@ -82,5 +79,4 @@ When I'm not working with data, I enjoy:
 - 🌍 Traveling and exploring new places
 
 ---
-
 ⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me. I'm always open to learning, collaborating, and creating something meaningful with data.*
