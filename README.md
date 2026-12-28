@@ -21,7 +21,6 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 
 - 🎓 B.Tech in Computer Science Engineering from CSMU, Navi Mumbai.
 - 📊 Interested in Data Analytics and Business Intelligence.
-- 💼 Seeking Data Analyst and Business Analyst opportunities.
 - 📈 Experienced in building analytical dashboards across finance, hospitality, retail, and procurement domains.
 - 🐍 Skilled in data analysis, data cleaning, visualization, and reporting.
 - 🚀 Open to collaborations, internships, and analytics projects.
