@@ -1,58 +1,86 @@
-<h3 align="left">Hey 👋, I'm Keshav!</h3>
+# Hi 👋, I'm Chennakeshav Kanepogu
 
-<a href="https://www.linkedin.com/in/chennakeshav-kanepogu-3b9084267/" target="_blank">
-  <img align="left" alt="LinkedIn" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
+### Data Analyst | Business Analyst
 
-<a href="mailto:chennakeshavkaneogu@gmail.com">
-  <img align="left" alt="Gmail" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
+I'm a **Computer Science Engineering graduate** from CSMU, Navi Mumbai, based in Mumbai, India 🇮🇳.
 
-<a href="https://github.com/Chennakeshav2003">
-  <img align="left" alt="GitHub" width="24px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
-</a>
+I'm passionate about transforming raw data into meaningful insights and actionable business decisions. I enjoy working with **Python, SQL, Excel, Power BI, and Tableau** to explore data, identify trends, and build impactful dashboards.
 
-<br />
-<br />
-
-Hi, I'm **Chennakeshav Kanepogu**, a Computer Science Engineering graduate from **Mumbai, India 🇮🇳**.
-
-I enjoy working with **Python, SQL, Excel, and Power BI** to solve real-world problems with data.
-<br /> Outside of work, I enjoy listening music 🎧, reading book 📚, and traveling 🏝️🗻.
-
-
-<img align="right" alt="Data Analytics" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-**📌 Talking about Myself**
-
-- 🎓 B.Tech Computer Science Engineering Graduate from CSMU, Navi mumbai.
-- 💼 Looking for **Data Analyst / Business Analyst** opportunities
-- 🏨 Built analytics dashboards for domains such as finance, hospitality, retail, and procurement
-- 📈 Achieved proficiency in Python, SQL, Power BI, Tableau, and Excel through hands-on projects and internships.
-- 🚀 Open to collaborations and analytics projects.
-- 📫 Reach me at **chennakeshavkanepogu@gmail.com**
-
-&nbsp;
-
-## 🛠 Languages & Tools
-
-<p>
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/mysql/mysql.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/pandas/pandas.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/numpy/numpy.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png">
-
-<img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/vscode/vscode.png">
-
-</p>
+I'm currently looking for opportunities as a **Data Analyst / Business Analyst**, where I can apply my analytical skills, learn new technologies, and contribute to data-driven business solutions.
 
 ---
-⭐️ **You can find more about me in my portfolio website here:** [Chennakeshav_Kanepogu](https://chennakeshav2003.github.io/portfolio/)
+
+## 🔗 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/chennakeshav-kanepogu-3b9084267/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Chennakeshav2003)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chennakeshavkanepogu@gmail.com)
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science Engineering from CSMU, Navi Mumbai.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 💼 Seeking Data Analyst and Business Analyst opportunities.
+- 📈 Experienced in building analytical dashboards across finance, hospitality, retail, and procurement domains.
+- 🐍 Skilled in data analysis, data cleaning, visualization, and reporting.
+- 🚀 Open to collaborations, internships, and analytics projects.
+- 🌱 Always learning and improving my technical and analytical skills.
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+**Programming & Query Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Data Analysis & Visualization**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 Areas of Interest
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Transformation
+- SQL Queries and Database Management
+- Business Intelligence and Reporting
+- Interactive Dashboard Development
+- Data Visualization and Storytelling
+- Business Performance Analysis
+
+---
+
+## 🌐 Portfolio
+
+Explore my projects, skills, and professional journey:
+
+**[Visit My Portfolio →](https://chennakeshav2003.github.io/portfolio/)**
+
+---
+
+## ⚡ Beyond the Data
+
+When I'm not working with data, I enjoy:
+
+- 🎧 Listening to music
+- 📚 Reading books
+- 🌍 Traveling and exploring new places
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me. I'm always open to learning, collaborating, and creating something meaningful with data.*
