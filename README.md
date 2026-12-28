@@ -7,6 +7,7 @@ I'm a **Computer Science Engineering graduate** from CSMU, Navi Mumbai, based in
 I'm passionate about transforming raw data into meaningful insights and actionable business decisions. I enjoy working with **Python, SQL, Machine Learning, Excel, Power BI, and Tableau** to explore data, identify trends, and build impactful dashboards.
 
 ---
+
 ## 🔗 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/chennakeshav-kanepogu-3b9084267/)
@@ -14,6 +15,7 @@ I'm passionate about transforming raw data into meaningful insights and actionab
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chennakeshavkanepogu@gmail.com)
 
 ---
+
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science Engineering from CSMU, Navi Mumbai.
@@ -24,6 +26,7 @@ I'm passionate about transforming raw data into meaningful insights and actionab
 - 🌱 Always learning and improving my technical and analytical skills.
 
 ---
+
 ## 🛠️ Technical Skills & Tools
 
 **Programming & Query Languages**
@@ -51,6 +54,7 @@ I'm passionate about transforming raw data into meaningful insights and actionab
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
+
 ## 📊 Areas of Interest
 
 - Exploratory Data Analysis (EDA)
@@ -62,13 +66,13 @@ I'm passionate about transforming raw data into meaningful insights and actionab
 - Business Performance Analysis
 
 ---
+
 ## 🌐 Portfolio
 
-Explore my projects, skills, and professional journey:
-
-**[Visit My Portfolio →](https://chennakeshav2003.github.io/portfolio/)**
+Explore my projects, skills, and professional journey: **[Visit My Portfolio →](https://chennakeshav2003.github.io/portfolio/)**
 
 ---
+
 ## ⚡ Beyond the Data
 
 When I'm not working with data, I enjoy:
