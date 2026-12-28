@@ -4,12 +4,9 @@
 
 I'm a **Computer Science Engineering graduate** from CSMU, Navi Mumbai, based in Mumbai, India 🇮🇳.
 
-I'm passionate about transforming raw data into meaningful insights and actionable business decisions. I enjoy working with **Python, SQL, Excel, Power BI, and Tableau** to explore data, identify trends, and build impactful dashboards.
-
-I'm currently looking for opportunities as a **Data Analyst / Business Analyst**, where I can apply my analytical skills, learn new technologies, and contribute to data-driven business solutions.
+I'm passionate about transforming raw data into meaningful insights and actionable business decisions. I enjoy working with **Python, SQL, Machine Learning, Excel, Power BI, and Tableau** to explore data, identify trends, and build impactful dashboards.
 
 ---
-
 ## 🔗 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/chennakeshav-kanepogu-3b9084267/)
@@ -34,6 +31,7 @@ I'm currently looking for opportunities as a **Data Analyst / Business Analyst**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/MachineLearning-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=flat-square&logo=googlecolab&logoColor=white)
 
 
 **Data Analysis & Visualization**
